@@ -65,11 +65,10 @@ if [[ "$ZSH_SYSTEM_CLIPBOARD_METHOD" == "" ]]; then
 fi
 function _zsh_system_clipboard_method_refresh(){
   typeset -g _zsh_system_clipboard_method_current
+  local method_file="${XDG_CONFIG_HOME:-$HOME/.config}/zsh-system-clipboard/method"
 
-  if [[ -f ${XDG_CONFIG_HOME:-$HOME/.config}/zsh-system-clipboard/method ]]; then
-    _zsh_system_clipboard_method_current=$(cat \
-      ${XDG_CONFIG_HOME:-$HOME/.config}/zsh-system-clipboard/method \
-    )
+  if [[ -f "$method_file" ]]; then
+    _zsh_system_clipboard_method_current="$(<"$method_file")"
   else
     _zsh_system_clipboard_method_current=$ZSH_SYSTEM_CLIPBOARD_METHOD
   fi
