@@ -1,4 +1,4 @@
-<img width="100" src="https://github.com/kutsan/zsh-system-clipboard/raw/master/.github/assets/logo.png" alt="Logo" />
+<img width="100" src="https://github.com/kutsan/zsh-system-clipboard/raw/main/.github/assets/logo.png" alt="Logo" />
 
 # zsh-system-clipboard
 
@@ -12,7 +12,7 @@ It also supports synchronizing to [tmux](https://github.com/tmux/tmux)' (or [tma
 
 ## Installation
 
-#### Using Plugin Managers
+### Using Plugin Managers
 
 Use your favorite plugin manager, e.g. [zplug](https://github.com/zplug/zplug):
 
@@ -24,12 +24,12 @@ zplug "kutsan/zsh-system-clipboard"
 
 Clone this repository somewhere,
 
-```
+```text
 git clone https://github.com/kutsan/zsh-system-clipboard ${ZSH_CUSTOM:-~/.zsh}/plugins/zsh-system-clipboard
 
 ```
 
-Source the [`zsh-system-clipboard.zsh`](https://github.com/kutsan/zsh-system-clipboard/blob/master/zsh-system-clipboard.zsh) file in your `~/.zshrc`.
+Source the [`zsh-system-clipboard.zsh`](https://github.com/kutsan/zsh-system-clipboard/blob/main/zsh-system-clipboard.zsh) file in your `~/.zshrc`.
 
 ```sh
 source "${ZSH_CUSTOM:-~/.zsh}/plugins/zsh-system-clipboard/zsh-system-clipboard.zsh"
